@@ -1,0 +1,3 @@
+1|Reading|Reading|JAVA|High|30|DONE
+2|Reading|Java Collections|JAVA|High|60|DONE
+3|Coding|Array Problems|JAVA|Medium|90|PENDING

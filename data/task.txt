@@ -1,0 +1,5 @@
+1|Reading|Reading|Java|High|30|DONE
+2|Reading|Java Collections|JAVA|High|30|PENDING
+3|Coding|Exception Handling|JAVA|Medium|30|PENDING
+4|Reading|JAVA COLLECTIONS|JAVA|High|60|DONE
+5|Coding|JDBC|JAVA|Low|30|PENDING
