@@ -42,7 +42,7 @@ Study Task Tracker
 │       │
 │       ├── service
 │       │   ├── TaskService.java
-│       │   └── FileManger.java
+│       │   └── FileManager.java
 │       │
 │       └── mainProgram
 │           └── MainProgram.java
