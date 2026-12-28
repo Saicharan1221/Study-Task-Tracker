@@ -1,3 +1,22 @@
 1|Reading|Reading|JAVA|High|30|DONE
 2|Reading|Java Collections|JAVA|High|60|DONE
-3|Coding|Array Problems|JAVA|Medium|90|PENDING
+3|Coding|Array Problems|JAVA|Medium|90|DONE
+4|Reading|java Collections|Java|High|30|PENDING
+5|Reading|collections|java|High|30|PENDING
+6|Coding|exceptions|java|Medium|40|PENDING
+7|Reading|OOps|java|Medium|30|PENDING
+8|Coding|Exception|java|High|60|DONE
+9|Reading|OOPS|java|Medium|30|PENDING
+10|Reading|java oops|java|Medium|30|PENDING
+11|Coding|exceptions|java|High|60|DONE
+12|Reading|Joins|SQl|Medium|30|PENDING
+13|Coding|Collecions|Java|High|60|DONE
+14|Reading|java oops|java|Medium|45|PENDING
+15|Reading|Sql Joins|Sql|Medium|30|PENDING
+16|Coding|OOPS|Java|High|60|DONE
+17|Reading|SQl Joins|Sql|Medium|30|PENDING
+18|Coding|Core Java|Java|High|45|DONE
+19|Reading|Sql Joins|Sql|Medium|30|PENDING
+20|Coding|Java Exceptions|Java|High|60|DONE
+21|Reading|Sql Joins|Sql|Medium|30|PENDING
+22|Coding|Python OOPs|Python|High|45|DONE

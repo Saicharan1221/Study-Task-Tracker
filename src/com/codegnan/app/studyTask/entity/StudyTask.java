@@ -40,31 +40,7 @@ public abstract  class StudyTask {
    public TaskStatus getStatus() {
         return status;
     }
-//
-//    public void setId(int id) {
-//        this.id = id;
-//    }
-//
-//    public void setEstimatedMinutes(int estimatedMinutes) {
-//        this.estimatedMinutes = estimatedMinutes;
-//    }
-//
-//    public void setPriority(String priority) {
-//        this.priority = priority;
-//    }
-//
-//    public void setSubject(String subject) {
-//        this.subject = subject;
-//    }
-//
-//    public void setStatus(TaskStatus status) {
-//        this.status = status;
-//    }
-//
-//    public void setTitle(String title) {
-//        this.title = title;
-//    }
-
+    
     // mark as completed
     public void markDone(){
         status=TaskStatus.DONE;
